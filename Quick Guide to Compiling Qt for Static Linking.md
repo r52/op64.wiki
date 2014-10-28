@@ -1,5 +1,3 @@
-# Compiling Qt for Static Linking
-
 Instructions as of Qt version 5.3.2
 
 ## Windows
