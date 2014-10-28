@@ -16,3 +16,5 @@ Instructions as of Qt version 5.3.2
 4. Build with `nmake`
 5. Install with `nmake install`
 6. Remember to set the environment variable `QTDIR` to the install directory
+
+**Did something wrong?** Clean with `nmake clean` and reconfigure
