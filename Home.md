@@ -1,1 +1,1 @@
-Welcome to the op64 wiki!
+[[Compiling Qt for Static Linking]]
