@@ -1,1 +1,1 @@
-[[Compiling Qt for Static Linking]]
+[[Quick Guide to Compiling Qt for Static Linking]]
