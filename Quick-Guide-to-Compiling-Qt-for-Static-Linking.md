@@ -1,4 +1,4 @@
-Instructions as of Qt version 5.4.0
+Instructions as of Qt version 5.4.1
 
 ## Windows
 
