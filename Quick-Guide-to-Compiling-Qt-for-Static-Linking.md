@@ -1,4 +1,5 @@
 Instructions as of Qt version 5.4.1
+Git instructions as of Qt 5.5.0
 
 ## Windows
 
@@ -21,3 +22,7 @@ _For a super minimal build with only the necessary components to compile op64, t
 * _**NOTE** the source package installed with the online Qt installer is separated into 2 portions: Essentials and Addons. The Essentials package does not include the modules `activeqt location sensors connectivity graphicaleffects enginio serialport websockets translations` (and many others), therefore the corresponding `-skip` options must be removed._
 
 **Did something wrong?** Clean the build with `nmake clean` and configuration with `nmake confclean`, then reconfigure
+
+### Building from Git
+
+If building from the [Qt Git repo](http://code.qt.io/cgit/), [Perl](https://www.perl.org/get.html) is also required.
