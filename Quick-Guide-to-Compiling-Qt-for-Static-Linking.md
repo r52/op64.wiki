@@ -1,4 +1,5 @@
 Instructions as of Qt version 5.4.1
+
 Git instructions as of Qt 5.5.0
 
 ## Windows
