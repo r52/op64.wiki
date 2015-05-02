@@ -1,6 +1,6 @@
 Instructions as of Qt version 5.4.1
 
-Git instructions as of Qt 5.5.0
+Git instructions as of Qt5 branch 5.5
 
 ## Windows
 
