@@ -48,4 +48,4 @@ Tested on Ubuntu 14.04
 3. Configure Qt using the commands above, but exclude `-prefix` and `-mp`
 4. Build with `make`
 5. Install with `sudo make install`
-
+6. Setup your `PATH` to `/usr/local/Qt-%VERSION%/bin:$PATH`
