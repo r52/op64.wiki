@@ -30,5 +30,22 @@ _For a super minimal build with only the necessary components to compile op64, t
 If building from the [Qt Git repository](http://code.qt.io/cgit/), [Perl](https://www.perl.org/get.html) is also required.
 
 1. Clone the Qt Git repository `git clone git://code.qt.io/qt/qt5.git`
-2. Initialize the repository using `perl init-repository --no-webkit --module-subset=qtbase` or `./init-repository` on cygwin with the same arguments. (Add --force to update)
-3. Continue using the instructions above.
+2. Initialize the repository using `perl init-repository --no-webkit --module-subset=qtbase` or `./init-repository` on cygwin/linux with the same arguments. (Add --force to update)
+3. Continue using the same configuration instructions above.
+
+## Linux
+
+Tested on Ubuntu 14.04
+
+### Dependencies
+
+`perl python build-essential mesa-common-dev libglu1-mesa-dev libxcb1 libxcb1-dev libx11-xcb1 libx11-xcb-dev libxcb-keysyms1 libxcb-keysyms1-dev libxcb-image0 libxcb-image0-dev libxcb-shm0 libxcb-shm0-dev libxcb-icccm4 libxcb-icccm4-dev libxcb-sync1 libxcb-sync-dev libxcb-xfixes0-dev libxrender-dev libxcb-shape0-dev libxcb-randr0-dev libxcb-render-util0 libxcb-render-util0-dev libxcb-glx0-dev`
+
+### Building
+
+1. Acquire a copy of the Qt source code from http://www.qt.io/download-open-source/ or from Git
+2. Navigate to the directory of the Qt source code. Initialize the repository using instructions above if building from Git
+3. Configure Qt using the commands above, but exclude `-prefix` and `-mp`
+4. Build with `make`
+5. Install with `sudo make install`
+
