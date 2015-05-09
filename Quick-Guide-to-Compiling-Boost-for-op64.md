@@ -11,6 +11,8 @@ Instructions as of Boost 1.58.0
 
 ## Linux
 
+Tested on Ubuntu 14.04
+
 1. Acquire a copy of the Boost library from http://www.boost.org/
 2. Navigate to the directory of the Boost library where you've extracted it
 3. Build Boost.Build using `./bootstrap.sh --prefix=/usr/local`
