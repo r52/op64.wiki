@@ -2,8 +2,6 @@ Instructions as of Boost 1.58.0
 
 ## Windows
 
-### Building
-
 1. Acquire a copy of the Boost library from http://www.boost.org/
 2. Open up a Visual Studio command prompt (and navigate to the directory of the Boost library)
 3. Build Boost.Build using `bootstrap.bat`
