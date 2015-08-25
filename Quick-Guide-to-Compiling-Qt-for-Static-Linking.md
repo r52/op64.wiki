@@ -11,7 +11,7 @@ Instructions as of Qt version 5.5.0
 1. Acquire a copy of the Qt source code from http://www.qt.io/download-open-source/
 2. Open up a Visual Studio command prompt (and navigate to the directory of the Qt source code)
 3. Configure Qt using the command 
-`configure -prefix "<installdir>" -debug-and-release -opensource -confirm-license -c++11 -static -no-compile-examples -nomake examples -nomake tests -skip webkit -no-icu -opengl desktop -mp`
+`configure -prefix "<installdir>" -debug-and-release -opensource -confirm-license -c++11 -static -no-compile-examples -nomake examples -nomake tests -skip webkit -no-icu -opengl desktop -mp -qt-zlib -qt-pcre -qt-libpng -qt-libjpeg -qt-freetype -qt-harfbuzz`
 replacing `<installdir>` with where you want Qt to be installed
 4. Build with `nmake`
 5. Install with `nmake install`
