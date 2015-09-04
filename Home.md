@@ -1,4 +1,4 @@
-[[Quick Guide to Compiling Qt for Static Linking]]
+[[Quick Guide to Compiling Qt for op64]]
 
 [[Quick Guide to Compiling Boost for op64]]
 
