@@ -1,11 +1,12 @@
-Instructions as of Boost 1.58.0
+Instructions as of Boost 1.60.0
 
 ## Windows
 
 1. Acquire a copy of the Boost library from http://www.boost.org/
 2. Open up a Visual Studio command prompt (and navigate to the directory of the Boost library)
 3. Build Boost.Build using `bootstrap.bat`
-4. Build Boost with `b2 --stagedir=./stage --with-filesystem --with-log toolset=<compiler> address-model=64 variant=debug,release link=shared threading=multi runtime-link=shared stage`
+4. Build Boost with `b2 --with-filesystem --with-log toolset=<compiler> address-model=64 variant=release link=shared threading=multi runtime-link=shared stage`
+  1. Do it again except with `variant=debug` for debug builds
 5. Copy the built lib files from `$BOOST_ROOT$/stage/lib` to `op64/Libraries/boost/win_x64/lib` and copy the DLLs to op64's main directory
 6. Remember to set the environment variable `BOOST_ROOT` to the Boost directory
 
